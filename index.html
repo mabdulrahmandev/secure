@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>IsThisSafe – Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="site-header-wrap">
+    <header class="container site-header">
+      <a href="/" class="brand" aria-label="IsThisSafe home">
+        <div class="brand-logo">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L4 6v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V6l-8-4z" fill="currentColor" />
+          </svg>
+        </div>
+        <span class="brand-name">IsThisSafe</span>
+      </a>
+
+      <nav class="nav-main" aria-label="Primary">
+        <a href="/websites">Websites</a>
+        <a href="/countries">Countries</a>
+        <a href="/cities">Cities</a>
+        <a href="/phones">Phone Numbers</a>
+        <a href="/pricing">Pricing</a>
+      </nav>
+
+      <div class="nav-auth">
+        <a href="/login" class="link-muted">Log In</a>
+        <a href="/support" class="link-muted" style="display: none;">Support</a>
+        <a href="/" class="btn btn-primary">Check Now</a>
+      </div>
+    </header>
+  </div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+
+        <div class="hero-tabs">
+          <!-- Tabs radios -->
+          <input type="radio" name="hero-tab" id="hero-tab-link" checked>
+          <input type="radio" name="hero-tab" id="hero-tab-file">
+
+          <!-- Tabs list -->
+          <div class="tabs-list">
+            <label for="hero-tab-link" class="tabs-trigger">
+              <!-- link icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M10 13a5 5 0 0 1 0-7l1.5-1.5a5 5 0 0 1 7 7L17 12" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <path d="M14 11a5 5 0 0 1 0 7L12.5 19.5a5 5 0 0 1-7-7L7 10" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+              Search Anything
+            </label>
+            <label for="hero-tab-file" class="tabs-trigger">
+              <!-- file icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M6 2h7l5 5v15H6z" stroke-width="2" />
+                <path d="M13 2v7h5" stroke-width="2" />
+              </svg>
+              Scan Files
+            </label>
+          </div>
+
+          <!-- Tabs content -->
+          <div class="tabs-content">
+            <!-- LINK TAB -->
+            <div class="tab-panel tab-panel-link">
+              <h1 class="hero-title">Is this safe? Find out fast.</h1>
+              <p class="hero-subtitle">
+                Search cities, countries, phone numbers, and websites — all in one place.
+              </p>
+
+              <div class="hero-search-bar" aria-label="Search bar">
+                <input class="hero-search-input" type="text"
+                  placeholder="Type a city, country, phone number, or website"
+                  aria-label="Search cities, countries, phone numbers, or websites" />
+                <button class="btn btn-primary" type="button">
+                  Search
+                </button>
+              </div>
+
+              <p class="hero-terms">
+                By using IsThisSafe you agree to our
+                <a href="/terms">terms of service</a>
+                and
+                <a href="/privacy">privacy policy</a>.
+              </p>
+            </div>
+
+            <!-- FILE TAB -->
+            <div class="tab-panel tab-panel-file">
+              <h1 class="hero-title">Scan a file with IsThisSafe</h1>
+              <p class="hero-subtitle">
+                Detect viruses, malware, and unsafe content before you open it.
+              </p>
+
+              <div class="file-card">
+                <label class="file-drop">
+                  <svg class="file-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path d="M6 2h7l5 5v15H6z" stroke-width="2" />
+                    <path d="M13 2v7h5" stroke-width="2" />
+                  </svg>
+                  <p class="file-title">Drop your file here or click to browse</p>
+                  <p class="file-subtext">Maximum file size: 50MB</p>
+                  <input type="file" class="file-input" aria-label="File input" />
+                </label>
+
+                <p class="hero-file-terms">
+                  By uploading a file you agree to our
+                  <a href="/terms">terms of service</a>
+                  and
+                  <a href="/privacy">privacy policy</a>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- RECENT ACTIVITY -->
+    <section class="section">
+      <div class="container" style="max-width: 64rem;">
+        <div class="section-header">
+          <h2 class="section-title">Recent activity</h2>
+          <div class="section-actions">
+            <button type="button" class="chip-btn">Refresh</button>
+            <button type="button" class="chip-btn">Clear</button>
+          </div>
+        </div>
+
+        <ul class="activity-list">
+          <!-- Item 1 -->
+          <li class="activity-item">
+            <div class="activity-icon-wrap">
+              <!-- website_check icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <rect x="3" y="4" width="18" height="16" rx="2" stroke-width="2" />
+                <path d="M3 8h18" stroke-width="2" />
+              </svg>
+            </div>
+            <div class="activity-main">
+              <div class="activity-line">
+                <a href="/report/website/example.com" class="activity-label">Checked example.com</a>
+                <span class="badge badge-safe">Safe</span>
+                <span class="activity-time">• 3 minutes ago</span>
+              </div>
+              <div class="activity-meta">Website · United States</div>
+            </div>
+          </li>
+
+          <!-- Item 2 -->
+          <li class="activity-item">
+            <div class="activity-icon-wrap">
+              <!-- file_scan icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M6 2h7l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" stroke-width="2" />
+                <path d="M13 2v6h6" stroke-width="2" />
+              </svg>
+            </div>
+            <div class="activity-main">
+              <div class="activity-line">
+                <a href="/report/file/invoice.pdf" class="activity-label">Scanned invoice.pdf</a>
+                <span class="badge badge-warning">Warning</span>
+                <span class="activity-time">• 42 minutes ago</span>
+              </div>
+              <div class="activity-meta">PDF · 1.2 MB</div>
+            </div>
+          </li>
+
+          <!-- Item 3 -->
+          <li class="activity-item">
+            <div class="activity-icon-wrap">
+              <!-- phone_lookup icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <rect x="7" y="2" width="10" height="20" rx="2" stroke-width="2" />
+                <circle cx="12" cy="18" r="1" />
+              </svg>
+            </div>
+            <div class="activity-main">
+              <div class="activity-line">
+                <span class="activity-label">Looked up +92 300 1234567</span>
+                <span class="badge badge-info">Info</span>
+                <span class="activity-time">• 5 hours ago</span>
+              </div>
+              <div class="activity-meta">Pakistan · Mobile</div>
+            </div>
+          </li>
+
+          <!-- Item 4 -->
+          <li class="activity-item">
+            <div class="activity-icon-wrap">
+              <!-- city_lookup icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M4 21h16M6 21V9h4v12M14 21V5h4v16" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="activity-main">
+              <div class="activity-line">
+                <span class="activity-label">Searched Karachi</span>
+                <span class="badge badge-safe">Safe</span>
+                <span class="activity-time">• 20 hours ago</span>
+              </div>
+              <div class="activity-meta">City · Pakistan</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-center-header">
+          <h2 class="section-center-title">What users say</h2>
+          <p class="section-center-subtitle">
+            Real feedback from people using IsThisSafe
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- t1 -->
+          <article class="testimonial-card">
+            <div class="testimonial-header">
+              <div class="avatar-fallback">AK</div>
+              <div>
+                <p class="testimonial-name">Ayesha K.</p>
+                <p class="testimonial-role">Marketer</p>
+              </div>
+            </div>
+            <p class="testimonial-quote">
+              “Found a phishing site in seconds. IsThisSafe saved our team a headache.”
+            </p>
+            <div class="stars" aria-label="Rating: 5 out of 5">
+              <!-- 5 stars on -->
+              <svg class="star-on" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.035a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.035a1 1 0 0 0-1.176 0l-2.802 2.035c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="star-on" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.035a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.035a1 1 0 0 0-1.176 0l-2.802 2.035c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="star-on" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.035a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.035a1 1 0 0 0-1.176 0l-2.802 2.035c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="star-on" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.035a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.035a1 1 0 0 0-1.176 0l-2.802 2.035c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="star-on" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.035a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.035a1 1 0 0 0-1.176 0l-2.802 2.035c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292z" />
+              </svg>
+            </div>
+          </article>
+
+          <!-- t2 -->
+          <article class="testimonial-card">
+            <div class="testimonial-header">
+              <div class="avatar-fallback">OR</div>
+              <div>
+                <p class="testimonial-name">Omar R.</p>
+                <p class="testimonial-role">Freelancer</p>
+              </div>
+            </div>
+            <p class="testimonial-quote">
+              “I use it before opening client files—fast and reliable.”
+            </p>
+            <div class="stars" aria-label="Rating: 5 out of 5">
+              <!-- 5 stars on -->
+              <svg class="star-on" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.035a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.035a1 1 0 0 0-1.176 0l-2.802 2.035c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="star-on" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.035a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.035a1 1 0 0 0-1.176 0l-2.802 2.035c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="star-on" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.035a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.035a1 1 0 0 0-1.176 0l-2.802 2.035c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="star-on" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.035a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.035a1 1 0 0 0-1.176 0l-2.802 2.035c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="star-on" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.035a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.035a1 1 0 0 0-1.176 0l-2.802 2.035c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292z" />
+              </svg>
+            </div>
+          </article>
+
+          <!-- t3 -->
+          <article class="testimonial-card">
+            <div class="testimonial-header">
+              <div class="avatar-fallback">FS</div>
+              <div>
+                <p class="testimonial-name">Fatima S.</p>
+                <p class="testimonial-role">Student</p>
+              </div>
+            </div>
+            <p class="testimonial-quote">
+              “Great for checking random links. Simple, clean, quick.”
+            </p>
+            <div class="stars" aria-label="Rating: 4 out of 5">
+              <!-- 4 on, 1 off -->
+              <svg class="star-on" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.035a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.035a1 1 0 0 0-1.176 0l-2.802 2.035c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="star-on" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.035a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.035a1 1 0 0 0-1.176 0l-2.802 2.035c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="star-on" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.035a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.035a1 1 0 0 0-1.176 0l-2.802 2.035c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="star-on" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.035a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.035a1 1 0 0 0-1.176 0l-2.802 2.035c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="star-off" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.802 2.035a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.802-2.035a1 1 0 0 0-1.176 0l-2.802 2.035c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292z" />
+              </svg>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-center-header">
+          <h2 class="section-center-title">Frequently asked questions</h2>
+          <p class="section-center-subtitle">
+            Everything you need to know about IsThisSafe
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span>What can I search on IsThisSafe?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M6 9l6 6 6-6" stroke-width="2" />
+              </svg>
+            </summary>
+            <div class="faq-body">
+              Websites, cities, countries, and phone numbers. Use the file tab to scan documents for malware.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Do you store my searches or files?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M6 9l6 6 6-6" stroke-width="2" />
+              </svg>
+            </summary>
+            <div class="faq-body">
+              No. We’re privacy-first—queries and files aren’t stored. See our
+              <a href="/privacy">privacy policy</a>.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Is the file scanner free?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M6 9l6 6 6-6" stroke-width="2" />
+              </svg>
+            </summary>
+            <div class="faq-body">
+              Yes for basic scans. Advanced checks may require a plan—see
+              <a href="/pricing">pricing</a>.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>What file types are supported?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M6 9l6 6 6-6" stroke-width="2" />
+              </svg>
+            </summary>
+            <div class="faq-body">
+              Common docs (PDF, DOCX), images (PNG/JPG), archives (ZIP), and more up to 50MB.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-center-header">
+          <h2 class="section-center-title">Why Is This Safe?</h2>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon-wrap">
+              <!-- checkIcon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Trusted Results</h3>
+            <p class="feature-desc">
+              Signals and checks designed to reduce false alarms.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrap">
+              <!-- speedIcon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Lightning Fast</h3>
+            <p class="feature-desc">
+              Get answers in seconds with low-latency lookups.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrap">
+              <!-- lockIcon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Privacy-First</h3>
+            <p class="feature-desc">
+              End-to-end encryption. We never store your queries or files.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div>
+          <a href="/" class="brand">
+            <div class="brand-logo">
+              <svg viewBox="0 0 24 24" class="w-6 h-6" fill="currentColor">
+                <path d="M12 2L4 6v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V6l-8-4z" class="text-primary-foreground" />
+              </svg>
+            </div>
+            <span class="brand-name" style="color:#fff;">IsThisSafe</span>
+          </a>
+          <p class="footer-brand-text">
+            Search websites, phone numbers, cities, and countries — and scan files for threats.
+            Find out if it’s safe, fast.
+          </p>
+        </div>
+
+        <!-- Explore -->
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="/websites">Websites</a></li>
+            <li><a href="/countries">Countries</a></li>
+            <li><a href="/cities">Cities</a></li>
+            <li><a href="/phones">Phone Numbers</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div>
+          <h3 class="footer-heading">Support</h3>
+          <ul class="footer-links">
+            <li><a href="/help">Help Center</a></li>
+            <li><a href="/support">Contact Support</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/status">Service Status</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal -->
+        <div>
+          <h3 class="footer-heading">Legal</h3>
+          <ul class="footer-links">
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms of Service</a></li>
+            <li><a href="/security">Security</a></li>
+            <li><a href="/compliance">Compliance</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> IsThisSafe. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter/X">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18 2h3l-7.5 8.6L22 22h-6l-4.3-5.8L6 22H3l8.1-9.3L2 2h6l3.8 5.2L18 2z" />
+            </svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M13 22v-8h3l1-4h-4V7.5A1.5 1.5 0 0 1 14.5 6H17V2h-3.5A5.5 5.5 0 0 0 8 7.5V10H5v4h3v8h5z" />
+            </svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M6 9H3v12h3V9zM4.5 3a1.75 1.75 0 1 0 0 3.5A1.75 1.75 0 0 0 4.5 3zM21 21h-3v-6.5c0-2.6-3-2.4-3 0V21h-3V9h3v1.8c1.4-2.6 6-2.8 6 2.5V21z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // sirf year auto update ke liye, baqi sab pure HTML/CSS hai
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+
+</html>
